@@ -197,7 +197,8 @@ When option **5** is selected, the program:
 
 ## 🧑‍💻 Author
 
-**Tharunkaarthik Gopinath**    
+**Tharunkaarthik Gopinath**   
+
 Developed for demonstration and educational purposes in C programming (structs, dynamic memory, input validation, and file-free grade management).
 
 ---
