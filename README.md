@@ -5,6 +5,26 @@ It supports input validation, letter-grade conversion, sorting, searching, and s
 
 ---
 
+## 💡 Programming Concepts Demonstrated
+
+This project showcases intermediate-to-advanced **C programming** skills and concepts, including:
+
+- **Structures (`struct`)** for organizing related data (students and course components)
+- **Dynamic memory allocation** (`malloc`, `realloc`, `free`)
+- **Pointers and pointer arithmetic**
+- **String handling** (`fgets`, `strcpy`, `strcmp`, `strcspn`)
+- **Input validation and buffer clearing**
+- **Mathematical operations** (`round`, `fabs`)
+- **Modular program design** (multiple helper functions)
+- **Data validation logic** (weight checks, numeric range checks)
+- **Sorting algorithms** (bubble sort)
+- **Menu-driven program structure**
+- **Use of global variables** and cleanup via `atexit()`
+
+This makes the project an excellent example of real-world C programming applied to a practical use case.
+
+---
+
 ## 📋 Features
 
 - **Single Student Mode:**  
@@ -197,7 +217,7 @@ When option **5** is selected, the program:
 
 ## 🧑‍💻 Author
 
-**Tharunkaarthik Gopinath**   
+**Tharunkaarthik Gopinath**  
 
 Developed for demonstration and educational purposes in C programming (structs, dynamic memory, input validation, and file-free grade management).
 
